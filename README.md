@@ -1,88 +1,30 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Shivalik Capital Banner" width="100%">
-</p>
-
-# Shivalik Capital
+# Shivalik Research
 
 🌐 https://shivalik-capital.github.io/
 
-**Independent quantitative investment research, systematic strategy development, and macroeconomic analysis.**
+*(Formerly titled Shivalik Capital during Q2–Q3 2026; renamed **Shivalik Research** in Q4 2026 to emphasize strictly non-commercial, academic quantitative finance research.)*
 
-Shivalik Capital is a personal research project focused on exploring data-driven investing through quantitative finance, market research, and systematic trading strategies.
+**Independent quantitative finance research, market microstructure diagnostics, and bias-corrected empirical testing.**
 
-The goal is simple: publish transparent research, explain investment ideas clearly, and document the process behind building systematic investment models.
-
----
-
-## What You'll Find
-
-### Quantitative Research
-- Backtesting of systematic investment strategies
-- Performance analysis
-- Risk and return metrics
-- Strategy assumptions and limitations
-
-### Investor Letters
-Quarterly letters discussing:
-- Portfolio performance
-- Market outlook
-- Economic developments
-- Research updates
-
-### Market Analysis
-Coverage of:
-- Equity markets
-- Commodities
-- Macroeconomic trends
-- Central bank policy
-- Interest rates and inflation
+Shivalik Research is a student-led empirical finance project based in Panchkula, Haryana. No external capital is managed. Every model, assumption, tax/cost wedge, and negative result is published openly alongside reproducible Python code.
 
 ---
 
-## Publications
+## Research Archive
 
-- [Q2 2026 Investor Letter](q2-2026.html)
-
-More reports will be added as research is completed.
-
----
-
-## Philosophy
-
-Markets reward discipline over prediction.
-
-Rather than relying on opinions or short-term speculation, Shivalik Capital focuses on:
-
-- Evidence-based investing
-- Systematic decision making
-- Long-term thinking
-- Transparent research
-
-Every strategy published includes its methodology, assumptions, and limitations.
+- **Q4 2026 (Code & Analytics Live · LaTeX Manuscript In Progress):** *Liquidity Shocks, Turnover Regimes, and Regulatory Friction: Testing Short-Horizon Residual Reversal Across India (NSE Nifty 50) and the U.S. (S&P 500)*
+- [Q3 2026 Research Paper — Tri-Factor Composite Momentum](q3-research.html)
+- [Q3 2026 Research Note — The True Cost of Turnover](q3-2026.html)
+- [Q2 2026 Inception Note](q2-2026.html)
 
 ---
-## Roadmap
 
-- ✅ Launch website
-- ✅ Publish first investor letter
-- 🔄 Publish quarterly investor letters
-- 🔄 Release quantitative research papers
-- 🔄 Interactive market dashboard
-- 🔄 Performance analytics
-- 🔄 Strategy archive
+## Engine Repository
 
-## Technology
-
-This website is built using:
-
-- HTML
-- CSS
-- JavaScript
-- GitHub
-- Python
+All data loaders, point-in-time constituent histories, daily $T+1$ Open backtests, and IIMA / Ken French 4-factor regression suites live in [shivalik-capital-engine](https://github.com/Shivalik-Capital/shivalik-capital-engine).
 
 ---
 
 ## Disclaimer
 
-The content published on this website is for educational and research purposes only. Nothing presented should be considered financial or investment advice. Past performance does not guarantee future results.
+All content on this site is for academic research and educational transparency only. No real money or external client capital is managed, and nothing published here constitutes financial or investment advice.
